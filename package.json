@@ -1,0 +1,17 @@
+{
+  "name": "patch-drift",
+  "version": "0.1.0",
+  "description": "Apply unified diff patches to files that have drifted since the diff was generated: context matching, GNU-patch-style offsets and fuzz, and refusal instead of guessing when the target is ambiguous.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["patch", "diff", "unified-diff", "apply", "fuzz", "offset", "merge"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/patch-drift.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
